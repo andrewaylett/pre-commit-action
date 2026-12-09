@@ -26,7 +26,7 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       with:
         persist-credentials: false
-    - uses: andrewaylett/pre-commit-action@ff68e241ac52fd9040e75e9de487e10946e2b2c6 # v4
+    - uses: andrewaylett/pre-commit-action@5ed2169be91470d023853079ad4679b7853a877c # v4
 ```
 
 This does a few things:
@@ -47,7 +47,7 @@ Here's a sample step configuration that only runs the `flake8` hook against all
 the files (use the template above except for the `pre-commit` action):
 
 ```yaml
-    - uses: andrewaylett/pre-commit-action@ff68e241ac52fd9040e75e9de487e10946e2b2c6 # v4
+    - uses: andrewaylett/pre-commit-action@5ed2169be91470d023853079ad4679b7853a877c # v4
       with:
         extra_args: flake8 --all-files
 ```
@@ -64,7 +64,7 @@ how npm supply-chain worms execute, so this action sets
 install scripts, opt out:
 
 ```yaml
-    - uses: andrewaylett/pre-commit-action@ff68e241ac52fd9040e75e9de487e10946e2b2c6 # v4
+    - uses: andrewaylett/pre-commit-action@5ed2169be91470d023853079ad4679b7853a877c # v4
       with:
         npm_ignore_scripts: 'false'
 ```
