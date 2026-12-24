@@ -17,10 +17,6 @@ repos:
   rev: v0.21.0
   hooks:
   - id: yamlfmt
-- repo: https://github.com/jdx/jactionlint
-  rev: v2.7.2
-  hooks:
-  - id: jactionlint
 - repo: https://github.com/editorconfig-checker/editorconfig-checker.python
   rev: 3.11.1
   hooks:
